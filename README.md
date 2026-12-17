@@ -1,7 +1,7 @@
 <h1 align="center">José Fabián Zumbado</h1>
 
 <p align="center">
-  I build things somewhere between backend, data, cloud and AI.
+  I build things
 </p>
 
 <p align="center">
